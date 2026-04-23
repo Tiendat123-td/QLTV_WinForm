@@ -1,0 +1,48 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Data.SqlClient;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace TieuLuan_Demo
+{
+    public partial class frmQLND : Form
+    {
+        public frmQLND()
+        {
+            InitializeComponent();
+        }
+        void LoadTaiKhoan()
+        {
+            Connection conn = new Connection();
+            if (!conn.moKetnoi()) return;
+
+            string query = @"
+                    SELECT 
+                        ND.id,
+                        ND.TenDangNhap,
+                        NND.TenNhomNguoiDung
+                    FROM NGUOIDUNG ND
+                    JOIN NHOMNGUOIDUNG NND ON ND.idNhomNguoiDung = NND.id
+                ";
+
+            SqlDataAdapter da = new SqlDataAdapter(query, conn.conn);
+            DataTable dt = new DataTable();
+            da.Fill(dt);
+
+            dgv_TaiKhoan.DataSource = dt;
+
+            conn.dongKetnoi();
+        }
+
+        private void frmQLND_Load(object sender, EventArgs e)
+        {
+            LoadTaiKhoan();
+        }
+    }
+}

@@ -1,0 +1,1009 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|d:\\vlute\\lap_trinh_net\\tieu_luan\\code_demo\\frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmdoimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|d:\\vlute\\lap_trinh_net\\tieu_luan\\code_demo\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthongtindg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthongtindg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|d:\\vlute\\lap_trinh_net\\tieu_luan\\code_demo\\rptthongketheloai.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:rptthongketheloai.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmtaotaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmtaotaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlbc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlbc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlqd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlqd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlqd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlqd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqldg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqldg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqldg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqldg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlbc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlbc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\qlthuviendataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:qlthuviendataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlnd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlnd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlnd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlnd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmnguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmnguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmtaotaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmtaotaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmsuathedocgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmsuathedocgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmsuathedocgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmsuathedocgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemdocgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemdocgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmsuatacgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmsuatacgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmsuatacgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmsuatacgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmsuathongtintuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmsuathongtintuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmsuathongtintuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmsuathongtintuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemmota_tuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemmota_tuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemmota_tuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemmota_tuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthongtintuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthongtintuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthongtintuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthongtintuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlpt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlpt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemphieumuon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemphieumuon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlmt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlmt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlmt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlmt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmphieutrasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmphieutrasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqlpt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqlpt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmphieutrasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmphieutrasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemphieuthuphat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemphieuthuphat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemphieuthuphat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemphieuthuphat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemtheloaidg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemtheloaidg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemtheloaidg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemtheloaidg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemphieumuon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemphieumuon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmnhapsachdaco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmnhapsachdaco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmnhapsachdaco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmnhapsachdaco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmnhapsachmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmnhapsachmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmnhapsachmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmnhapsachmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemtacgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemtacgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemtacgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemtacgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemtuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemtuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemtuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemtuasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmsuatheloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmsuatheloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmsuatheloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmsuatheloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemdocgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemdocgia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmqldg.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmqldg.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmthemtuasach.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBE1BA0C-8BBE-4DD9-8C00-3732B3ED6E6B}|TieuLuan_Demo.csproj|solutionrelative:frmthemtuasach.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 107,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmDoiMatKhau.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmDoiMatKhau.cs",
+              "RelativeDocumentMoniker": "frmDoiMatKhau.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmDoiMatKhau.cs [Design]",
+              "RelativeToolTip": "frmDoiMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:15:02.903Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "frmDangNhap.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmDangNhap.cs [Design]",
+              "RelativeToolTip": "frmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:13:50.821Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmThongTinDG.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThongTinDG.cs",
+              "RelativeDocumentMoniker": "frmThongTinDG.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThongTinDG.cs",
+              "RelativeToolTip": "frmThongTinDG.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAMwA8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T05:24:20.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmTaoTaiKhoan.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmTaoTaiKhoan.cs",
+              "RelativeDocumentMoniker": "frmTaoTaiKhoan.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmTaoTaiKhoan.cs [Design]",
+              "RelativeToolTip": "frmTaoTaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T02:23:10.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmTrangChu.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmTrangChu.cs",
+              "RelativeDocumentMoniker": "frmTrangChu.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmTrangChu.cs",
+              "RelativeToolTip": "frmTrangChu.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAmwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T08:54:04.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmReport.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmReport.cs",
+              "RelativeDocumentMoniker": "frmReport.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmReport.cs [Design]",
+              "RelativeToolTip": "frmReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T07:58:49.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmTrangChu.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmTrangChu.cs",
+              "RelativeDocumentMoniker": "frmTrangChu.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmTrangChu.cs [Design]",
+              "RelativeToolTip": "frmTrangChu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T08:53:59.704Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmQLBC.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLBC.cs",
+              "RelativeDocumentMoniker": "frmQLBC.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLBC.cs [Design]",
+              "RelativeToolTip": "frmQLBC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T06:58:22.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "rptThongKeTheLoai.rdlc [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\rptThongKeTheLoai.rdlc",
+              "RelativeDocumentMoniker": "rptThongKeTheLoai.rdlc",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\rptThongKeTheLoai.rdlc [Design]",
+              "RelativeToolTip": "rptThongKeTheLoai.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-04-07T08:26:32.731Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmQLQD.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLQD.cs",
+              "RelativeDocumentMoniker": "frmQLQD.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLQD.cs [Design]",
+              "RelativeToolTip": "frmQLQD.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T08:32:26.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmQLQD.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLQD.cs",
+              "RelativeDocumentMoniker": "frmQLQD.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLQD.cs",
+              "RelativeToolTip": "frmQLQD.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwC4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T08:40:10.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmThongTinTaiKhoan.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThongTinTaiKhoan.cs",
+              "RelativeDocumentMoniker": "frmThongTinTaiKhoan.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThongTinTaiKhoan.cs",
+              "RelativeToolTip": "frmThongTinTaiKhoan.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAcwIcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T08:34:40.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmThongTinTaiKhoan.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThongTinTaiKhoan.cs",
+              "RelativeDocumentMoniker": "frmThongTinTaiKhoan.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThongTinTaiKhoan.cs [Design]",
+              "RelativeToolTip": "frmThongTinTaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T02:22:22.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmQLDG.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLDG.cs",
+              "RelativeDocumentMoniker": "frmQLDG.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLDG.cs",
+              "RelativeToolTip": "frmQLDG.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAwwMEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T04:42:56.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmQLDG.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLDG.cs",
+              "RelativeDocumentMoniker": "frmQLDG.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLDG.cs [Design]",
+              "RelativeToolTip": "frmQLDG.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T07:31:09.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmReport.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmReport.cs",
+              "RelativeDocumentMoniker": "frmReport.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmReport.cs",
+              "RelativeToolTip": "frmReport.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T07:59:34.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmQLBC.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLBC.cs",
+              "RelativeDocumentMoniker": "frmQLBC.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLBC.cs",
+              "RelativeToolTip": "frmQLBC.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T07:13:57.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "QLThuVienDataSet.xsd",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\QLThuVienDataSet.xsd",
+              "RelativeDocumentMoniker": "QLThuVienDataSet.xsd",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\QLThuVienDataSet.xsd",
+              "RelativeToolTip": "QLThuVienDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-04-07T08:07:07.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmQLSach.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLSach.cs",
+              "RelativeDocumentMoniker": "frmQLSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLSach.cs [Design]",
+              "RelativeToolTip": "frmQLSach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:08:33.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmQLSach.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLSach.cs",
+              "RelativeDocumentMoniker": "frmQLSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLSach.cs",
+              "RelativeToolTip": "frmQLSach.cs",
+              "ViewState": "AgIAALwCAAAAAAAAAAAQwMMCAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T10:03:06.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmQLND.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLND.cs",
+              "RelativeDocumentMoniker": "frmQLND.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLND.cs",
+              "RelativeToolTip": "frmQLND.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T09:05:38.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "frmNguoiDung.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmNguoiDung.cs",
+              "RelativeDocumentMoniker": "frmNguoiDung.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmNguoiDung.cs [Design]",
+              "RelativeToolTip": "frmNguoiDung.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T02:22:27.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frmQLND.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLND.cs",
+              "RelativeDocumentMoniker": "frmQLND.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLND.cs [Design]",
+              "RelativeToolTip": "frmQLND.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T08:39:31.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmTaoTaiKhoan.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmTaoTaiKhoan.cs",
+              "RelativeDocumentMoniker": "frmTaoTaiKhoan.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmTaoTaiKhoan.cs",
+              "RelativeToolTip": "frmTaoTaiKhoan.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAQwGAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T02:40:05.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmSuaTheDocGia.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTheDocGia.cs",
+              "RelativeDocumentMoniker": "frmSuaTheDocGia.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTheDocGia.cs [Design]",
+              "RelativeToolTip": "frmSuaTheDocGia.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T02:32:38.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "frmSuaTheDocGia.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTheDocGia.cs",
+              "RelativeDocumentMoniker": "frmSuaTheDocGia.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTheDocGia.cs",
+              "RelativeToolTip": "frmSuaTheDocGia.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAAwO0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T05:40:46.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frmSuaTacGia.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTacGia.cs",
+              "RelativeDocumentMoniker": "frmSuaTacGia.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTacGia.cs",
+              "RelativeToolTip": "frmSuaTacGia.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwBkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T10:04:59.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frmThemDocGia.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemDocGia.cs",
+              "RelativeDocumentMoniker": "frmThemDocGia.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemDocGia.cs [Design]",
+              "RelativeToolTip": "frmThemDocGia.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T06:40:10.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "frmSuaThongTinTuaSach.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaThongTinTuaSach.cs",
+              "RelativeDocumentMoniker": "frmSuaThongTinTuaSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaThongTinTuaSach.cs",
+              "RelativeToolTip": "frmSuaThongTinTuaSach.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAqwP8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:57:52.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "frmSuaTacGia.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTacGia.cs",
+              "RelativeDocumentMoniker": "frmSuaTacGia.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTacGia.cs [Design]",
+              "RelativeToolTip": "frmSuaTacGia.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:34:25.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "frmSuaThongTinTuaSach.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaThongTinTuaSach.cs",
+              "RelativeDocumentMoniker": "frmSuaThongTinTuaSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaThongTinTuaSach.cs [Design]",
+              "RelativeToolTip": "frmSuaThongTinTuaSach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:12:20.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "frmThemMoTa_TuaSach.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemMoTa_TuaSach.cs",
+              "RelativeDocumentMoniker": "frmThemMoTa_TuaSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemMoTa_TuaSach.cs",
+              "RelativeToolTip": "frmThemMoTa_TuaSach.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAkwG0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T09:03:48.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "frmThemMoTa_TuaSach.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemMoTa_TuaSach.cs",
+              "RelativeDocumentMoniker": "frmThemMoTa_TuaSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemMoTa_TuaSach.cs [Design]",
+              "RelativeToolTip": "frmThemMoTa_TuaSach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:42:39.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "frmThongTinTuaSach.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThongTinTuaSach.cs",
+              "RelativeDocumentMoniker": "frmThongTinTuaSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThongTinTuaSach.cs",
+              "RelativeToolTip": "frmThongTinTuaSach.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAgwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T08:11:24.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "frmThongTinTuaSach.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThongTinTuaSach.cs",
+              "RelativeDocumentMoniker": "frmThongTinTuaSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThongTinTuaSach.cs [Design]",
+              "RelativeToolTip": "frmThongTinTuaSach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T16:16:41.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\Connection.cs",
+              "RelativeDocumentMoniker": "Connection.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\Connection.cs",
+              "RelativeToolTip": "Connection.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T07:26:53.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "frmThemPhieuMuon.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemPhieuMuon.cs",
+              "RelativeDocumentMoniker": "frmThemPhieuMuon.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemPhieuMuon.cs [Design]",
+              "RelativeToolTip": "frmThemPhieuMuon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:17:29.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "frmQLPT.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLPT.cs",
+              "RelativeDocumentMoniker": "frmQLPT.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLPT.cs [Design]",
+              "RelativeToolTip": "frmQLPT.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:17:59.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "frmQLMT.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLMT.cs",
+              "RelativeDocumentMoniker": "frmQLMT.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLMT.cs",
+              "RelativeToolTip": "frmQLMT.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAmwCsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:57:27.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "frmPhieuTraSach.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmPhieuTraSach.cs",
+              "RelativeDocumentMoniker": "frmPhieuTraSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmPhieuTraSach.cs",
+              "RelativeToolTip": "frmPhieuTraSach.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAwIYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T07:23:35.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "frmQLMT.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLMT.cs",
+              "RelativeDocumentMoniker": "frmQLMT.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLMT.cs [Design]",
+              "RelativeToolTip": "frmQLMT.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T07:55:23.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "frmQLPT.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLPT.cs",
+              "RelativeDocumentMoniker": "frmQLPT.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLPT.cs",
+              "RelativeToolTip": "frmQLPT.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwB4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T09:26:43.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "frmPhieuTraSach.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmPhieuTraSach.cs",
+              "RelativeDocumentMoniker": "frmPhieuTraSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmPhieuTraSach.cs [Design]",
+              "RelativeToolTip": "frmPhieuTraSach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T07:21:57.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "frmThemPhieuThuPhat.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemPhieuThuPhat.cs",
+              "RelativeDocumentMoniker": "frmThemPhieuThuPhat.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemPhieuThuPhat.cs [Design]",
+              "RelativeToolTip": "frmThemPhieuThuPhat.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T09:10:47.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "frmThemPhieuThuPhat.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemPhieuThuPhat.cs",
+              "RelativeDocumentMoniker": "frmThemPhieuThuPhat.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemPhieuThuPhat.cs",
+              "RelativeToolTip": "frmThemPhieuThuPhat.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAH0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T09:27:34.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "frmThemTheLoaiDG.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTheLoaiDG.cs",
+              "RelativeDocumentMoniker": "frmThemTheLoaiDG.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTheLoaiDG.cs",
+              "RelativeToolTip": "frmThemTheLoaiDG.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAQwHUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T11:21:50.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "frmThemTheLoaiDG.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTheLoaiDG.cs",
+              "RelativeDocumentMoniker": "frmThemTheLoaiDG.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTheLoaiDG.cs [Design]",
+              "RelativeToolTip": "frmThemTheLoaiDG.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T11:21:48.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "frmThemPhieuMuon.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemPhieuMuon.cs",
+              "RelativeDocumentMoniker": "frmThemPhieuMuon.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemPhieuMuon.cs",
+              "RelativeToolTip": "frmThemPhieuMuon.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAwLUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T08:42:25.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "frmNhapSachDaCo.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmNhapSachDaCo.cs",
+              "RelativeDocumentMoniker": "frmNhapSachDaCo.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmNhapSachDaCo.cs [Design]",
+              "RelativeToolTip": "frmNhapSachDaCo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T14:27:00.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "frmNhapSachDaCo.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmNhapSachDaCo.cs",
+              "RelativeDocumentMoniker": "frmNhapSachDaCo.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmNhapSachDaCo.cs",
+              "RelativeToolTip": "frmNhapSachDaCo.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T01:54:26.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "frmNhapSachMoi.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmNhapSachMoi.cs",
+              "RelativeDocumentMoniker": "frmNhapSachMoi.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmNhapSachMoi.cs",
+              "RelativeToolTip": "frmNhapSachMoi.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAYwNAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T15:12:44.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "frmNhapSachMoi.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmNhapSachMoi.cs",
+              "RelativeDocumentMoniker": "frmNhapSachMoi.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmNhapSachMoi.cs [Design]",
+              "RelativeToolTip": "frmNhapSachMoi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T15:12:39.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "frmThemTacGia.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTacGia.cs",
+              "RelativeDocumentMoniker": "frmThemTacGia.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTacGia.cs [Design]",
+              "RelativeToolTip": "frmThemTacGia.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T02:22:40.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "frmThemTacGia.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTacGia.cs",
+              "RelativeDocumentMoniker": "frmThemTacGia.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTacGia.cs",
+              "RelativeToolTip": "frmThemTacGia.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAmwD8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T08:33:34.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "frmThemTuaSach.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTuaSach.cs",
+              "RelativeDocumentMoniker": "frmThemTuaSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTuaSach.cs [Design]",
+              "RelativeToolTip": "frmThemTuaSach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T15:11:51.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "frmThemTuaSach.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTuaSach.cs",
+              "RelativeDocumentMoniker": "frmThemTuaSach.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTuaSach.cs",
+              "RelativeToolTip": "frmThemTuaSach.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAGcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T15:11:58.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "frmSuaTheLoai.cs [Design]",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTheLoai.cs",
+              "RelativeDocumentMoniker": "frmSuaTheLoai.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTheLoai.cs [Design]",
+              "RelativeToolTip": "frmSuaTheLoai.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T11:12:01.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "frmSuaTheLoai.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTheLoai.cs",
+              "RelativeDocumentMoniker": "frmSuaTheLoai.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmSuaTheLoai.cs",
+              "RelativeToolTip": "frmSuaTheLoai.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T11:12:24.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "frmThemDocGia.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemDocGia.cs",
+              "RelativeDocumentMoniker": "frmThemDocGia.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemDocGia.cs",
+              "RelativeToolTip": "frmThemDocGia.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAQwPMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T06:40:13.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAApwAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T07:01:03.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "frmQLDG.Designer.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLDG.Designer.cs",
+              "RelativeDocumentMoniker": "frmQLDG.Designer.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmQLDG.Designer.cs",
+              "RelativeToolTip": "frmQLDG.Designer.cs",
+              "ViewState": "AgIAABgBAAAAAAAAAAAmwCQBAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T09:34:16.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "frmThemTuaSach.Designer.cs",
+              "DocumentMoniker": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTuaSach.Designer.cs",
+              "RelativeDocumentMoniker": "frmThemTuaSach.Designer.cs",
+              "ToolTip": "D:\\Vlute\\Lap_trinh_Net\\Tieu_Luan\\Code_Demo\\frmThemTuaSach.Designer.cs",
+              "RelativeToolTip": "frmThemTuaSach.Designer.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAgwLsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T07:57:55.196Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 293,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
